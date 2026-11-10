@@ -486,7 +486,7 @@ var PRODUCTS = [
       "1H3FTJTeE672MKVANQPB7xXwZu0cr0A0b",
       "1y1FXWqTgAyYztysrorIxukNYWXphzXDE"
     ],
-    "stock": 15,
+    "stock": 0,
     "age": [
       "5-8",
       "8+"
@@ -3202,7 +3202,7 @@ var PRODUCTS = [
       "1QmVyV1z3PtlIijhLm4cxboHpaXNZZiEK"
     ],
     "videos": [],
-    "stock": 10,
+    "stock": 0,
     "age": [
       "5-8",
       "8+"
@@ -3517,6 +3517,63 @@ var PRODUCTS = [
     ],
     "videos": [],
     "stock": 20,
+    "age": [
+      "any"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-174",
+    "name": "Cute Cartoon Lamps",
+    "categories": [
+      "Crystals & Lamps"
+    ],
+    "mrp": 200,
+    "fundooPrice": 0,
+    "description": "A wonderful Cute Cartoon Lamps that makes an amazing return gift for kids parties. Fun, exciting, and sure to bring smiles!",
+    "images": [
+      "1u7x-sBbWynwNuBslCLw0jGnSSjbLJ0Po"
+    ],
+    "videos": [],
+    "stock": 0,
+    "age": [
+      "any"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-175",
+    "name": "Crystal Lamps",
+    "categories": [
+      "Crystals & Lamps"
+    ],
+    "mrp": 200,
+    "fundooPrice": 0,
+    "description": "A wonderful Crystal Lamps that makes an amazing return gift for kids parties. Fun, exciting, and sure to bring smiles!",
+    "images": [
+      "1Ot3e2dFZOdU-jjXvckm072mso_nwmXKn"
+    ],
+    "videos": [],
+    "stock": 0,
+    "age": [
+      "any"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-176",
+    "name": "Quote Diaries",
+    "categories": [
+      "Stationery Sets"
+    ],
+    "mrp": 200,
+    "fundooPrice": 0,
+    "description": "A delightful Quote Diaries that makes the perfect return gift! Kids will love this fun and practical stationery pick.",
+    "images": [
+      "1oSz7hyze5mR4hw5H44j-hIqDxDRNvbnQ"
+    ],
+    "videos": [],
+    "stock": 0,
     "age": [
       "any"
     ],
