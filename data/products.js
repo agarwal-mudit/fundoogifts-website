@@ -3593,7 +3593,9 @@ var PRODUCTS = [
       "1GZv0RHA8SsjLASbK_qEUFzzCvJXLxDso",
       "1xUmvx1A6e20YkiF4cpFZddOz5dE2VzT5"
     ],
-    "videos": [],
+    "videos": [
+      "jelMMJmpKn8"
+    ],
     "stock": 40,
     "age": [
       "5-8",
@@ -3633,7 +3635,9 @@ var PRODUCTS = [
     "images": [
       "1wB9njyYAEqO757IKoI27tgpik2_UsAVc"
     ],
-    "videos": [],
+    "videos": [
+      "cQXWx7xjvdE"
+    ],
     "stock": 20,
     "age": [
       "2-5",
@@ -3654,7 +3658,9 @@ var PRODUCTS = [
     "images": [
       "1CozjW-oOtFpvgtXEmCi1pIkYOomRk-g9"
     ],
-    "videos": [],
+    "videos": [
+      "DcyHWnj2d9A"
+    ],
     "stock": 20,
     "age": [
       "5-8",
@@ -3693,7 +3699,9 @@ var PRODUCTS = [
     "images": [
       "1zLt0AluB2CqrWj7mTIhKiPVuz-C9q6b2"
     ],
-    "videos": [],
+    "videos": [
+      "18dZGP5zv8Y"
+    ],
     "stock": 5,
     "age": [
       "any"
