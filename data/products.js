@@ -3620,6 +3620,104 @@ var PRODUCTS = [
       "8+"
     ],
     "gender": "any"
+  },
+  {
+    "id": "prod-179",
+    "name": "Panda Fridge Magnet Notepad",
+    "categories": [
+      "Stationery Sets"
+    ],
+    "mrp": 120,
+    "fundooPrice": 100,
+    "description": "A cute panda-themed magnetic notepad with a pen included. Easily attaches to your fridge, making it perfect for grocery lists, reminders, and everyday notes. Available in 4 adorable designs.",
+    "images": [
+      "1wB9njyYAEqO757IKoI27tgpik2_UsAVc"
+    ],
+    "videos": [],
+    "stock": 20,
+    "age": [
+      "2-5",
+      "5-8",
+      "8+"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-180",
+    "name": "Invisible Ink Secret Message Pen",
+    "categories": [
+      "Art & Craft"
+    ],
+    "mrp": 50,
+    "fundooPrice": 30,
+    "description": "Write secret messages that remain invisible until revealed with the built-in UV light. A fun pen for secret notes, games, and creative activities!",
+    "images": [
+      "1CozjW-oOtFpvgtXEmCi1pIkYOomRk-g9"
+    ],
+    "videos": [],
+    "stock": 20,
+    "age": [
+      "5-8",
+      "8+"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-181",
+    "name": "Kids' 3-Compartment Lunch Box",
+    "categories": [
+      "Bottles & Lunch Boxes"
+    ],
+    "mrp": 600,
+    "fundooPrice": 480,
+    "description": "A fun and practical lunch box featuring a stainless-steel inner tray, three compartments, and a transparent printed lid with secure side clips. Available in cute designs, perfect for school lunches!",
+    "images": [
+      "1yCdkJGld9-Ih6k0zIb605eaRNt_9gXvZ"
+    ],
+    "videos": [],
+    "stock": 5,
+    "age": [
+      "any"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-182",
+    "name": "Stainless Steel Sealed Cup",
+    "categories": [
+      "Bottles & Lunch Boxes"
+    ],
+    "mrp": 500,
+    "fundooPrice": 400,
+    "description": "A handy insulated-style food cup with a secure sealed lid, perfect for carrying soups and meals on the go. Comes with a convenient spork and straw for easy eating and sipping.",
+    "images": [
+      "1zLt0AluB2CqrWj7mTIhKiPVuz-C9q6b2"
+    ],
+    "videos": [],
+    "stock": 5,
+    "age": [
+      "any"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-183",
+    "name": "DIY Name Plate Kit",
+    "categories": [
+      "Art & Craft"
+    ],
+    "mrp": 200,
+    "fundooPrice": 0,
+    "description": "A fun personalised craft kit for kids to create their own decorative name plates. Includes a wooden name plate, paint colours, and brush. Perfect for creative activities and return gifts!",
+    "images": [
+      "19RXfdL66oWTN5zgfeTcqtwkNBhKN2R9e"
+    ],
+    "videos": [],
+    "stock": 10,
+    "age": [
+      "any"
+    ],
+    "gender": "any"
   }
 ];
 var SITE_CONFIG = {
