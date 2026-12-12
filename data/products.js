@@ -6,7 +6,7 @@ var PRODUCTS = [
       "Puzzle & Games"
     ],
     "mrp": 240,
-    "fundooPrice": 180,
+    "fundooPrice": 200,
     "offerPrice": 0,
     "description": "3-in-1 Wooden Puzzle Toy | Brain Development & Skill Building Puzzle | Multicolour",
     "images": [
@@ -3716,6 +3716,47 @@ var PRODUCTS = [
     "stock": 10,
     "age": [
       "any"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-184",
+    "name": "3-in-1 Wooden Educational Puzzle",
+    "categories": [
+      "Art & Craft",
+      "Puzzle & Games"
+    ],
+    "mrp": 250,
+    "fundooPrice": 200,
+    "description": "A fun learning board combining alphabet recognition, shape matching and colourful tangram puzzles. Helps develop early learning skills, logical thinking, problem-solving and hand-eye coordination through play.",
+    "images": [
+      "1XL7GsOvT2bqcuxBlHGHsgf854jOSGlAY"
+    ],
+    "videos": [],
+    "stock": 10,
+    "age": [
+      "0-2",
+      "2-5"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-185",
+    "name": "Wooden Stacking Tower Game",
+    "categories": [
+      "Puzzle & Games"
+    ],
+    "mrp": 150,
+    "fundooPrice": 120,
+    "description": "A fun balance and strategy game where players take turns removing and stacking colourful wooden blocks without letting the tower fall. Great for developing concentration, patience and problem-solving skills.",
+    "images": [
+      "1eWJQNgWzxYnNQaSGzKHO6tPf2NFZpua2"
+    ],
+    "videos": [],
+    "stock": 10,
+    "age": [
+      "5-8",
+      "8+"
     ],
     "gender": "any"
   }
