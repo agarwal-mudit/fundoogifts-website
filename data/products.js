@@ -3528,14 +3528,14 @@ var PRODUCTS = [
     "categories": [
       "Crystals & Lamps"
     ],
-    "mrp": 200,
-    "fundooPrice": 0,
+    "mrp": 120,
+    "fundooPrice": 100,
     "description": "A wonderful Cute Cartoon Lamps that makes an amazing return gift for kids parties. Fun, exciting, and sure to bring smiles!",
     "images": [
       "1u7x-sBbWynwNuBslCLw0jGnSSjbLJ0Po"
     ],
     "videos": [],
-    "stock": 0,
+    "stock": 10,
     "age": [
       "any"
     ],
@@ -3547,14 +3547,14 @@ var PRODUCTS = [
     "categories": [
       "Crystals & Lamps"
     ],
-    "mrp": 200,
-    "fundooPrice": 0,
+    "mrp": 150,
+    "fundooPrice": 120,
     "description": "A wonderful Crystal Lamps that makes an amazing return gift for kids parties. Fun, exciting, and sure to bring smiles!",
     "images": [
       "1Ot3e2dFZOdU-jjXvckm072mso_nwmXKn"
     ],
     "videos": [],
-    "stock": 0,
+    "stock": 10,
     "age": [
       "any"
     ],
@@ -3566,16 +3566,58 @@ var PRODUCTS = [
     "categories": [
       "Stationery Sets"
     ],
-    "mrp": 200,
-    "fundooPrice": 0,
+    "mrp": 120,
+    "fundooPrice": 80,
     "description": "A delightful Quote Diaries that makes the perfect return gift! Kids will love this fun and practical stationery pick.",
     "images": [
       "1oSz7hyze5mR4hw5H44j-hIqDxDRNvbnQ"
     ],
     "videos": [],
-    "stock": 0,
+    "stock": 20,
     "age": [
       "any"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-177",
+    "name": "Frog Balance Tree Game",
+    "categories": [
+      "Puzzle & Games"
+    ],
+    "mrp": 350,
+    "fundooPrice": 250,
+    "description": "🐸 Frog Balance Educational Game Fun balance board game that teaches counting, logic and thinking through playful learning.\n🧮 Math & Counting Skill Builder Helps kids learn numbers, addition and balance while improving problem-solving skills.\n🧠 Boosts Focus & Intelligence Encourages concentration, patience and strategic thinking in growing minds.\n👨‍👩‍👧 Family Learning Board Game Perfect indoor family game for kids, parents and classroom group activities.\n🎁 Safe, Durable & Gift-Ready Child-safe materials make it a great educational gift for birthdays and festivals.",
+    "images": [
+      "1OA1ZOoM8NH-08dsgH7E4CCqN7n16CfEn",
+      "1GZv0RHA8SsjLASbK_qEUFzzCvJXLxDso",
+      "1xUmvx1A6e20YkiF4cpFZddOz5dE2VzT5"
+    ],
+    "videos": [],
+    "stock": 40,
+    "age": [
+      "5-8",
+      "8+"
+    ],
+    "gender": "any"
+  },
+  {
+    "id": "prod-178",
+    "name": "Magnetic Play Set",
+    "categories": [
+      "Art & Craft"
+    ],
+    "mrp": 100,
+    "fundooPrice": 80,
+    "description": "A fun educational kit that introduces kids to magnets, magnetic poles, and simple science experiments through hands-on play. Helps develop curiosity, focus, creativity, and problem-solving skills.",
+    "images": [
+      "1cGcpnTmD4oB3MKZF9fRNqQxh7JKSozTi"
+    ],
+    "videos": [],
+    "stock": 10,
+    "age": [
+      "5-8",
+      "8+"
     ],
     "gender": "any"
   }
